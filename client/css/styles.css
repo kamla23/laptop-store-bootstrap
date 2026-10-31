@@ -1,0 +1,23 @@
+.custom-navbar {
+  background-color: #105F68;
+}
+
+.logo-part1 {
+  color: #ffffff; /* white */
+  font-weight: bold;
+}
+
+.logo-part2 {
+  color: #ffd700; /* gold/yellow */
+  font-weight: bold;
+}
+
+.hero-section {
+  padding: 80px 0;
+  background: linear-gradient(190deg,  #105F68,#ffffff 50% );
+}
+
+.hero-section h1 {
+  color: #26658c;
+}
+
